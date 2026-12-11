@@ -11,18 +11,29 @@ Cloud Engineering student who's probably either studying, volunteering, or learn
 
 ---
 
-### Volunteer highlights
-- **AWS CendekiAwan** — PR team, sponsor outreach
-- **AutoPilot Asia Hackathon** — social media promo, promo video, day-of event support
-- **AI Run Week (AIC)** — design team support
-- **Campus Hope Health Screening** — event coordination
-- **Beach Cleanup** — community environmental volunteering
+### 🤝 Volunteer Highlights
+
+**🌱 Community & Education**
+- 📚 **SJK Tamil School Teaching Volunteer** (Jun–Oct 2026): Bahasa Melayu facilitator, teaching English and Bahasa Melayu to primary school children
+- 💙 **Alrite Autism Centre** (Nov 2026): supported children with autism on a day trip to Planetarium Negara, keeping them safe, calm and happy
+- 🩺 **Campus Hope Health Screening** (Aug 2026): event coordination, social media promotion and on-ground usher
+- 🌊 **Beach Cleanup** (Jun 2026): community environmental volunteering
+
+**☁️ Tech & Events**
+- 🎭 **Tales of Archipelago** (Nov 2026): script writer and trainer of the talent actors
+- 🚀 **AWS Student Community Day** (Oct 2026): sponsorship committee, managing sponsors and communication with APU and AWS SBG
+- 🌏 **Migrant Times Forum** (Sep 2026): VIP usher
+- 🎥 **AWS Community Day** (Sep 2026): documenter, interviewer and content creator
+- 🤖 **AI and Cloud Skills Day** (Aug 2026): collaboration lead and participant management
+- ✈️ **AutoPilot Asia Hackathon** (Jul–Aug 2026): social media promo, promo video, day-of event support
+- 🏃 **AI Run Week (AIC)** (May–Jun 2026): design team support
+- 🎓 **AWS CendekiAwan** (May 2026): PR team, sponsor outreach
 
 ### Languages
-`Indonesian (Native)` · `Malay (Fluent)` · `English (Advanced)` · `Mandarin (HSK 4)` · `Spanish (A2)` · `Korean` · `French` · `Japanese`
+`🇮🇩 Indonesian (Native)` · `🇲🇾 Malay (Fluent)` · `🇬🇧 English (Advanced)` · `🇨🇳 Mandarin (HSK 4)` · `🇪🇸 Spanish (A2)` · `🇰🇷 Korean` · `🇫🇷 French` · `🇯🇵 Japanese` · `🇳🇱 Dutch`
 
 ### Currently exploring
-`Cloud Engineering` · `Python` · `SQL` · `New languages` · `Community events`
+`Cloud Engineering` · `AWS Cloud Services` · `Computer Networking` · `Cybersecurity` · `Python` · `SQL` · `New languages` · `Community events`
 
 ---
 
